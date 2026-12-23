@@ -1,0 +1,9 @@
+# Điền GitHub user hoặc team có quyền ghi rồi bỏ dấu # ở cuối mỗi dòng.
+# /src/core/                 @OWNER_CORE
+# /tests/core/               @OWNER_CORE
+# /src/client/               @OWNER_CLIENT
+# /tests/client/             @OWNER_CLIENT
+# /public/assets/            @OWNER_CLIENT
+# /src/common/               @OWNER_SHARED
+# /tests/integration/        @OWNER_SHARED
+# /.github/                  @OWNER_SHARED

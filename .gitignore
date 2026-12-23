@@ -1,0 +1,14 @@
+node_modules/
+dist/
+runs/
+playwright-report/
+test-results/
+.DS_Store
+coverage/
+.taste-skill/
+.agents/skills/
+.impeccable/
+.env
+.env.*
+*.log
+*.tsbuildinfo

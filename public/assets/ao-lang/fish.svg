@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 80" aria-hidden="true">
+      <defs>
+        <linearGradient id="scales" x2=".28" y2="1">
+          <stop stop-color="#d8ffff" />
+          <stop offset=".22" stop-color="#4ce9ff" />
+          <stop offset=".72" stop-color="#2790ed" />
+          <stop offset="1" stop-color="#4741ac" />
+        </linearGradient>
+      </defs>
+      <g stroke="#392557" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+        <path fill="#ff9d12" d="M33 23 Q36 6 52 6L51 11Q68 6 69 26ZM74 42Q99 23 96 42L90 51Q93 70 75 63Z" />
+        <path fill="url(#scales)" d="M8 40C8 11 63 4 76 35L83 55Q76 70 47 69Q13 68 8 40Z" />
+        <path fill="#fff6cf" d="M8 40Q21 52 38 49Q63 48 76 61Q56 76 24 64Q8 57 8 40Z" />
+        <path fill="#53d8ff" d="M51 43Q78 28 70 47Q65 64 51 43Z" />
+        <ellipse fill="white" cx="32" cy="33" rx="11" ry="13" />
+        <ellipse fill="#35204a" cx="29" cy="34" rx="6" ry="9" />
+        <circle fill="white" stroke="none" cx="27" cy="30" r="3.5" />
+        <path fill="#fc6171" d="M11 44Q19 54 30 47Q24 66 11 44Z" />
+        <ellipse fill="#ff8a93" stroke="none" cx="41" cy="48" rx="6" ry="3.5" />
+        <path stroke="#fff" d="M45 21l6 1M56 24l2 1" />
+      </g>
+    </svg>

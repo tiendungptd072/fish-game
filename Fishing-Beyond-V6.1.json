@@ -1,0 +1,1021 @@
+{
+  "version": 6.1,
+  "fish": {
+    "tilapia": {
+      "name": "Rô phi",
+      "boundsG": [
+        300,
+        1000,
+        1600,
+        2200,
+        3000,
+        4500
+      ],
+      "baseGold": 19,
+      "bite": "nhấp đôi rồi chìm",
+      "moves": [
+        "in",
+        "dash"
+      ],
+      "journalHint": "Đếm hai nhịp khẽ bên cầu tre rồi nhìn đầu phao. Khi vệt đỏ khuất hẳn mới giật.",
+      "nibbles": 2
+    },
+    "carp": {
+      "name": "Chép",
+      "boundsG": [
+        500,
+        2000,
+        4000,
+        7000,
+        12000,
+        20000
+      ],
+      "baseGold": 24,
+      "bite": "kéo ngang chậm",
+      "moves": [
+        "dash",
+        "rock"
+      ],
+      "journalHint": "Phao kéo ngang thì nhìn theo vệt nước. Gặp cá ghì ở đáy, đừng cố quay máy khi nó đã tì đá.",
+      "nibbles": null
+    },
+    "snake": {
+      "name": "Lóc",
+      "boundsG": [
+        500,
+        2000,
+        3000,
+        4000,
+        7000,
+        10000
+      ],
+      "baseGold": 26,
+      "bite": "táp hụt rồi siết",
+      "moves": [
+        "jump",
+        "rock"
+      ],
+      "journalHint": "Mồi ếch vừa bật khỏi nước, cứ để yên. Cú kéo sau tiếng táp mới đáng chờ.",
+      "nibbles": null
+    },
+    "perch": {
+      "name": "Rô đồng",
+      "boundsG": [
+        100,
+        300,
+        450,
+        600,
+        900,
+        1300
+      ],
+      "baseGold": 17,
+      "bite": "rung rồi chìm",
+      "moves": [
+        "rock",
+        "in"
+      ],
+      "journalHint": "Đám bèo lay theo gió, còn chóp phao rung ngược nhịp. Chờ nó chìm rồi hãy ra tay.",
+      "nibbles": null
+    },
+    "cat": {
+      "name": "Trê",
+      "boundsG": [
+        400,
+        1200,
+        1900,
+        3000,
+        5000,
+        8000
+      ],
+      "baseGold": 21,
+      "bite": "ghì lâu",
+      "moves": [
+        "rock",
+        "dash"
+      ],
+      "journalHint": "Chì chạm bùn chỉ gõ một cái. Lúc đầu cần trĩu mãi, cá mới giữ mồi.",
+      "nibbles": null
+    },
+    "grass": {
+      "name": "Trắm cỏ",
+      "boundsG": [
+        1000,
+        4000,
+        7000,
+        12000,
+        20000,
+        30000
+      ],
+      "baseGold": 28,
+      "bite": "kéo tăng dần",
+      "moves": [
+        "dash",
+        "in"
+      ],
+      "journalHint": "Bên bãi cỏ ngập, đường dây nặng dần. Chừa một khoảng cho cú lao đầu tiên.",
+      "nibbles": null
+    },
+    "crucian": {
+      "name": "Diếc",
+      "boundsG": [
+        100,
+        300,
+        500,
+        800,
+        1200,
+        1800
+      ],
+      "baseGold": 18,
+      "bite": "nâng phao",
+      "moves": [
+        "in",
+        "dash"
+      ],
+      "journalHint": "Chiếc phao nhô cao rồi nằm ngang. Thu phần dây võng trước khi giật.",
+      "nibbles": null
+    },
+    "barb": {
+      "name": "Mè vinh",
+      "boundsG": [
+        200,
+        600,
+        950,
+        1500,
+        2200,
+        3500
+      ],
+      "baseGold": 20,
+      "bite": "rê chéo",
+      "moves": [
+        "in",
+        "jump"
+      ],
+      "journalHint": "Nhìn đường phao cắt chéo qua đám lá. Sẵn tay thu khi cá quay vào.",
+      "nibbles": null
+    },
+    "white": {
+      "name": "Chày",
+      "boundsG": [
+        300,
+        800,
+        1200,
+        1800,
+        2700,
+        4000
+      ],
+      "baseGold": 23,
+      "bite": "khựng rồi giật ngang",
+      "moves": [
+        "dash",
+        "in"
+      ],
+      "journalHint": "Thìa vừa khựng đã giằng ngang. Đừng quay máy đuổi theo cú lao.",
+      "nibbles": null
+    },
+    "bagrid": {
+      "name": "Lăng",
+      "boundsG": [
+        1000,
+        4000,
+        7000,
+        12000,
+        25000,
+        35000
+      ],
+      "baseGold": 30,
+      "bite": "gõ đôi rồi ghì",
+      "moves": [
+        "rock",
+        "dash"
+      ],
+      "journalHint": "Hai tiếng gõ dưới chân bè. Đợi đầu cần cúi hẳn rồi đưa cá ra xa đá.",
+      "nibbles": 2
+    },
+    "goby": {
+      "name": "Bống suối",
+      "boundsG": [
+        40,
+        100,
+        160,
+        230,
+        350,
+        500
+      ],
+      "baseGold": 17,
+      "bite": "gõ đơn rồi giữ",
+      "moves": [
+        "rock",
+        "in"
+      ],
+      "journalHint": "Giữa bãi sỏi, cú gõ ngắn chưa nói lên nhiều. Để ý xem ngọn cần có còn bị ghì xuống.",
+      "nibbles": 1
+    },
+    "minnow": {
+      "name": "Mương",
+      "boundsG": [
+        30,
+        90,
+        130,
+        180,
+        250,
+        400
+      ],
+      "baseGold": 16,
+      "bite": "chìm chéo",
+      "moves": [
+        "in",
+        "dash"
+      ],
+      "journalHint": "Bọt trôi xuôi mà phao chìm chéo. Đón cá về bằng vài vòng thu.",
+      "nibbles": null
+    },
+    "loach": {
+      "name": "Chạch",
+      "boundsG": [
+        50,
+        150,
+        230,
+        320,
+        450,
+        700
+      ],
+      "baseGold": 19,
+      "bite": "rung mảnh rồi rê",
+      "moves": [
+        "rock",
+        "dash"
+      ],
+      "journalHint": "Qua rãnh sỏi sâu, ngọn rung mảnh rồi kéo dài. Hãy tìm khoảng trống để ép ngang.",
+      "nibbles": null
+    },
+    "nien": {
+      "name": "Cá niên",
+      "boundsG": [
+        150,
+        450,
+        750,
+        1100,
+        1600,
+        2500
+      ],
+      "baseGold": 22,
+      "bite": "nâng phao",
+      "moves": [
+        "dash",
+        "in"
+      ],
+      "journalHint": "Mép xoáy đội phao lên cao. Thu chùng trước, giật sau.",
+      "nibbles": null
+    },
+    "trout": {
+      "name": "Hồi cầu vồng",
+      "boundsG": [
+        400,
+        1300,
+        2200,
+        3500,
+        5000,
+        8000
+      ],
+      "baseGold": 27,
+      "bite": "kéo dứt khoát",
+      "moves": [
+        "jump",
+        "dash"
+      ],
+      "journalHint": "Bọt trắng vừa rẽ đôi, cá kéo dứt khoát. Nhớ hạ tay khi nó bật khỏi mặt nước.",
+      "nibbles": null
+    }
+  },
+  "bait": {
+    "worm": {
+      "name": "Giun",
+      "method": "float",
+      "gold": 0
+    },
+    "corn": {
+      "name": "Ngô",
+      "method": "float",
+      "gold": 30
+    },
+    "rice": {
+      "name": "Bột gạo",
+      "method": "float",
+      "gold": 50
+    },
+    "grub": {
+      "name": "Trùn",
+      "method": "bottom",
+      "gold": 0
+    },
+    "bran": {
+      "name": "Cám",
+      "method": "bottom",
+      "gold": 30
+    },
+    "shrimp": {
+      "name": "Tôm",
+      "method": "bottom",
+      "gold": 60
+    },
+    "spoon": {
+      "name": "Thìa",
+      "method": "lure",
+      "gold": 0
+    },
+    "minnowLure": {
+      "name": "Cá giả",
+      "method": "lure",
+      "gold": 100
+    },
+    "frog": {
+      "name": "Ếch giả",
+      "method": "lure",
+      "gold": 150
+    }
+  },
+  "maps": {
+    "lake": {
+      "name": "Ao làng",
+      "slots": [
+        {
+          "fish": "tilapia",
+          "bait": "worm",
+          "range": 0
+        },
+        {
+          "fish": "carp",
+          "bait": "corn",
+          "range": 1
+        },
+        {
+          "fish": "snake",
+          "bait": "frog",
+          "range": 2
+        },
+        {
+          "fish": "perch",
+          "bait": "worm",
+          "range": 2
+        },
+        {
+          "fish": "cat",
+          "bait": "grub",
+          "range": 1
+        },
+        {
+          "fish": "grass",
+          "bait": "bran",
+          "range": 2
+        },
+        {
+          "fish": "crucian",
+          "bait": "rice",
+          "range": 0
+        },
+        {
+          "fish": "barb",
+          "bait": "rice",
+          "range": 1
+        },
+        {
+          "fish": "white",
+          "bait": "spoon",
+          "range": 2
+        },
+        {
+          "fish": "bagrid",
+          "bait": "shrimp",
+          "range": 0
+        }
+      ]
+    },
+    "stream": {
+      "name": "Suối Đại Ngàn",
+      "slots": [
+        {
+          "fish": "goby",
+          "bait": "grub",
+          "range": 0
+        },
+        {
+          "fish": "minnow",
+          "bait": "worm",
+          "range": 1
+        },
+        {
+          "fish": "loach",
+          "bait": "grub",
+          "range": 2
+        },
+        {
+          "fish": "snake",
+          "bait": "frog",
+          "range": 0
+        },
+        {
+          "fish": "nien",
+          "bait": "rice",
+          "range": 1
+        },
+        {
+          "fish": "bagrid",
+          "bait": "shrimp",
+          "range": 2
+        },
+        {
+          "fish": "white",
+          "bait": "spoon",
+          "range": 0
+        },
+        {
+          "fish": "trout",
+          "bait": "minnowLure",
+          "range": 1
+        },
+        {
+          "fish": "carp",
+          "bait": "corn",
+          "range": 2
+        },
+        {
+          "fish": "cat",
+          "bait": "shrimp",
+          "range": 0
+        }
+      ]
+    },
+    "paid": {
+      "name": "Hồ Đại Ngư",
+      "slots": [
+        {
+          "fish": "tilapia",
+          "bait": "worm",
+          "range": 0
+        },
+        {
+          "fish": "carp",
+          "bait": "bran",
+          "range": 1
+        },
+        {
+          "fish": "grass",
+          "bait": "corn",
+          "range": 2
+        },
+        {
+          "fish": "snake",
+          "bait": "frog",
+          "range": 0
+        },
+        {
+          "fish": "cat",
+          "bait": "grub",
+          "range": 1
+        },
+        {
+          "fish": "bagrid",
+          "bait": "shrimp",
+          "range": 2
+        },
+        {
+          "fish": "white",
+          "bait": "spoon",
+          "range": 0
+        },
+        {
+          "fish": "trout",
+          "bait": "minnowLure",
+          "range": 1
+        },
+        {
+          "fish": "perch",
+          "bait": "worm",
+          "range": 2
+        },
+        {
+          "fish": "barb",
+          "bait": "rice",
+          "range": 0
+        }
+      ]
+    }
+  },
+  "rangeM": [
+    15,
+    19,
+    24
+  ],
+  "grades": [
+    "Common",
+    "Uncommon",
+    "Rare",
+    "Epic",
+    "Legendary"
+  ],
+  "tiers": {
+    "free": {
+      "price": 0,
+      "weights": [
+        55,
+        27,
+        13,
+        4.5,
+        0.5
+      ]
+    },
+    "A": {
+      "price": 30,
+      "weights": [
+        45,
+        30,
+        18,
+        6,
+        1
+      ]
+    },
+    "B": {
+      "price": 80,
+      "weights": [
+        25,
+        30,
+        25,
+        17,
+        3
+      ]
+    },
+    "C": {
+      "price": 150,
+      "weights": [
+        8,
+        17,
+        30,
+        37,
+        8
+      ]
+    }
+  },
+  "ticketUses": 5,
+  "priceFactors": [
+    1,
+    1.5,
+    2.5,
+    4,
+    7
+  ],
+  "growthGain": [
+    0.65,
+    0.55,
+    0.45,
+    0.35,
+    0.2
+  ],
+  "growthHours": [
+    2,
+    3,
+    4,
+    6,
+    8
+  ],
+  "rodPower": [
+    1,
+    1.2,
+    1.45
+  ],
+  "rodGold": [
+    0,
+    150,
+    450
+  ],
+  "linePower": [
+    1,
+    1.2,
+    1.5
+  ],
+  "lineGold": [
+    0,
+    100,
+    250
+  ],
+  "reelSpeed": [
+    1,
+    1.25
+  ],
+  "reelGold": [
+    0,
+    200
+  ],
+  "pond": [
+    {
+      "slots": 5,
+      "maxG": 30000,
+      "upgradeGold": 0
+    },
+    {
+      "slots": 10,
+      "maxG": 80000,
+      "upgradeGold": 500
+    },
+    {
+      "slots": 15,
+      "maxG": 180000,
+      "upgradeGold": 1500
+    }
+  ],
+  "progression": {
+    "startGold": 0,
+    "starterBaits": [
+      "worm",
+      "grub",
+      "spoon"
+    ],
+    "unlockSpeciesCount": {
+      "lake": 0,
+      "stream": 3,
+      "paid": 5,
+      "tournament": 5
+    },
+    "newSpeciesGold": 15,
+    "threeMethodsOneMapGold": 50,
+    "allSpeciesGold": 100,
+    "completion": [
+      "all15Species",
+      "wildLegendary",
+      "tournamentFirst"
+    ]
+  },
+  "rodNames": [
+    "Mầm tre (L)",
+    "Bờ lau ML",
+    "Thác bạc M"
+  ],
+  "lineNames": [
+    "Basic",
+    "Strong",
+    "Pro"
+  ],
+  "reelNames": [
+    "Basic",
+    "Swift"
+  ],
+  "repairPointsPerGold": 5,
+  "swimNames": {
+    "A": "Bờ cỏ",
+    "B": "Bè cho ăn",
+    "C": "Hố sâu"
+  },
+  "difficulty": [
+    "easy",
+    "standard",
+    "hard"
+  ],
+  "rangeWeights": [
+    8,
+    2,
+    1
+  ],
+  "cast": {
+    "flightTicks": 39,
+    "waitTicks": [
+      60,
+      180
+    ],
+    "inspectTicks": [
+      72,
+      144
+    ],
+    "nibbles": [
+      1,
+      3
+    ],
+    "bottomSinkTicks": 48,
+    "bottomReelTicks": [
+      39,
+      108
+    ],
+    "lureMaxAttempts": 3,
+    "spoonTicks": [
+      60,
+      150
+    ],
+    "minnowLureTicks": [
+      36,
+      150
+    ],
+    "twitchHeight": 0.75,
+    "frogTicks": [
+      36,
+      150
+    ],
+    "frogStopTicks": 90,
+    "biteTicks": 99,
+    "perfectHookTicks": 27,
+    "slackFish": [
+      "crucian",
+      "nien"
+    ],
+    "slackReelTicks": 14,
+    "gripGood": 100,
+    "gripLate": 74
+  },
+  "fight": {
+    "hz": 60,
+    "lineLengthM": 65,
+    "brakeStart": 3,
+    "brakeThresholds": [
+      27,
+      42,
+      57,
+      72,
+      87
+    ],
+    "firstRestTicks": 180,
+    "restTicks": [
+      174,
+      276
+    ],
+    "warnTicks": 65,
+    "moveTicks": {
+      "dash": 95,
+      "in": 93,
+      "jump": 81,
+      "rock": 390
+    },
+    "rockHoldTicks": 36,
+    "rockMinSide": 0.36,
+    "rockPerfectTicks": 192,
+    "giveTicks": 29,
+    "giveCooldownTicks": 138,
+    "giveLossM": 1.1,
+    "perfectGiveLossM": 0.35,
+    "dashPerfectTicks": 39,
+    "inPerfectTicks": 42,
+    "jumpPerfectTicks": 42,
+    "jumpHeight": 0.3,
+    "pumpTicks": 87,
+    "pumpHigh": 0.72,
+    "pumpLow": 0.43,
+    "pumpGainM": 0.64,
+    "currentComboTicks": 222,
+    "breakRodTicks": 30,
+    "breakLineTicks": 27,
+    "breakRodLoad": 140,
+    "breakLineLoad": 100,
+    "wearStart": 75,
+    "slackBelow": 12,
+    "controlBand": [
+      40,
+      75
+    ],
+    "earlyHpMax": 45,
+    "earlyDistMaxM": 5.85,
+    "passTicks": 162,
+    "passWindowTicks": [
+      60,
+      102
+    ],
+    "missM": 3,
+    "missHeal": 12,
+    "safeHpMax": 20,
+    "safeDistMaxM": 3,
+    "legendaryTurnBelow": 35,
+    "extraDashMinGrade": 3,
+    "gripRegenPerSec": 0,
+    "gripLossPerSec": 26,
+    "gripLossInPerSec": 55,
+    "pumpPerfectBelow": 76,
+    "pumpMaxLoad": 100
+  },
+  "fx": {
+    "largeFishGrades": [
+      3,
+      4
+    ],
+    "waterCueMs": 500,
+    "legendaryLandingMaxMs": 800,
+    "shakeDefault": false,
+    "cardWidth": 1200,
+    "cardHeight": 1500
+  },
+  "pondRules": {
+    "feedGold": 10,
+    "feedMs": 3600000,
+    "feedMultiplier": 2,
+    "soonMs": 1800000,
+    "nameLimit": 20,
+    "reserveBy": "maxG",
+    "lockBlocksSale": true
+  },
+  "badges": {
+    "first": "Tay câu mới",
+    "lightEpic": "Nhẹ tựa lông hồng",
+    "lowLoad": "Bàn tay thép",
+    "threePerfect": "Phản xạ hoàn hảo",
+    "current": "Người đọc dòng nước",
+    "hard": "Giác quan thứ sáu",
+    "legendary": "Kẻ săn huyền thoại",
+    "release": "Người giữ hồ",
+    "pond": "Mát tay"
+  },
+  "tournament": {
+    "name": "Chép Vàng",
+    "map": "lake",
+    "fish": "carp",
+    "bait": "corn",
+    "range": 1,
+    "rod": 2,
+    "line": 1,
+    "reel": 0,
+    "difficulty": "standard",
+    "gradesBeforeShuffle": [
+      1,
+      1,
+      1,
+      2,
+      3
+    ],
+    "aiNames": [
+      "Tí Tre",
+      "Mận",
+      "Bảy Sông",
+      "Cô Sen",
+      "Hai Đá",
+      "Chú Trúc",
+      "Ba Lưới"
+    ],
+    "aiBasePct": [
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70
+    ],
+    "aiPenaltyPct": {
+      "Uncommon": 0,
+      "Rare": 10,
+      "Epic": 25
+    },
+    "rankDesc": [
+      "totalG",
+      "bestG",
+      "caughtCount"
+    ],
+    "sharedRank": true,
+    "rewardsOnceGold": {
+      "finishWithCatch": 30,
+      "top3": 50,
+      "first": 100
+    }
+  },
+  "tutorial": {
+    "map": "lake",
+    "fish": "tilapia",
+    "caughtG": 650,
+    "bait": "worm",
+    "range": 0,
+    "nibbles": 2
+  },
+  "devOnly": {
+    "enabled": false,
+    "isolatedSave": true,
+    "scenarios": [
+      {
+        "map": "lake",
+        "fish": "tilapia",
+        "caughtG": 650,
+        "bait": "worm",
+        "range": 0,
+        "difficulty": "easy",
+        "muted": false,
+        "movesOverride": null
+      },
+      {
+        "map": "lake",
+        "fish": "cat",
+        "caughtG": 900,
+        "bait": "grub",
+        "range": 1,
+        "difficulty": "easy",
+        "muted": false,
+        "movesOverride": null
+      },
+      {
+        "map": "lake",
+        "fish": "white",
+        "caughtG": 550,
+        "bait": "spoon",
+        "range": 2,
+        "difficulty": "easy",
+        "muted": false,
+        "movesOverride": null
+      },
+      {
+        "map": "lake",
+        "fish": "white",
+        "caughtG": 550,
+        "bait": "spoon",
+        "range": 2,
+        "difficulty": "standard",
+        "muted": true,
+        "movesOverride": [
+          "in",
+          "dash"
+        ]
+      },
+      {
+        "map": "lake",
+        "fish": "tilapia",
+        "caughtG": 3000,
+        "bait": "worm",
+        "range": 0,
+        "difficulty": "easy",
+        "muted": false,
+        "movesOverride": null
+      }
+    ]
+  },
+  "schemaVersion": 1,
+  "saveKey": "fishing-beyond-v6",
+  "playtest": {
+    "firstCatchSecondsMax": 90,
+    "fightSecondsByRange": {
+      "Common": [
+        [
+          8,
+          22
+        ],
+        [
+          12,
+          25
+        ],
+        [
+          15,
+          32
+        ]
+      ],
+      "Uncommon": [
+        [
+          15,
+          30
+        ],
+        [
+          18,
+          32
+        ],
+        [
+          20,
+          36
+        ]
+      ],
+      "Rare": [
+        [
+          20,
+          40
+        ],
+        [
+          22,
+          42
+        ],
+        [
+          25,
+          45
+        ]
+      ],
+      "Epic": [
+        [
+          30,
+          60
+        ],
+        [
+          32,
+          65
+        ],
+        [
+          35,
+          70
+        ]
+      ],
+      "Legendary": [
+        [
+          45,
+          90
+        ],
+        [
+          45,
+          95
+        ],
+        [
+          45,
+          100
+        ]
+      ]
+    }
+  },
+  "badgeRules": {
+    "releaseCount": 10,
+    "releaseLegendaryCount": 1,
+    "pondMatureCount": 1
+  }
+}

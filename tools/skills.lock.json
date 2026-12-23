@@ -1,0 +1,4 @@
+[
+  {"id":"design-taste-frontend","repo":"Leonxlnx/taste-skill","rev":"bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb","dir":"skills/taste-skill","sha256":"fb58ff3c84739e8438184e15917023d93fe3a87eb3eeb98a003f8b3bb79d5411"},
+  {"id":"impeccable","repo":"pbakaus/impeccable","rev":"863e10a921be9122f24ed11539c09cc093e3e1b6","dir":".agents/skills/impeccable","sha256":"524e1c4e3826b5ead598346a53a8e7255b248d0691675eae62207918bac4903a"}
+]

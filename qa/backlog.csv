@@ -1,0 +1,33 @@
+﻿ID,Mốc,Phụ trách,Sau,Đầu việc,Điều kiện đạt,Kiểm tra,Trạng thái lúc bàn giao
+A0,M1,A,M0,Kiểm tra cấu hình,"Lỗi chỉ rõ trường sai, hai instance tách biệt",QA01,Có thể bắt đầu
+B0,M1,B,M0,Brief và preview,"Xác minh 2 skill, duyệt đủ 15 view",QA06,Có thể bắt đầu
+A1,M1,A,A0,Phao và giật,"7 strike chạy qua step, 2 nibble và seq",QA01,Chờ phụ thuộc
+B1,M1,B,B0,"Controller, input, HUD","Spy input không lặp, pause giữ tick, 15 preview",QA02,Chờ phụ thuộc
+A2,M1,A,A1,Lực và lịch cá,"Dây 26/27, cần 29/30, nhả 29/138, không hồi bám",QA03,Chờ phụ thuộc
+B2,M1,B,B1,Cảnh R3F và sóng,"Ảnh cắn, in, dash ở 3 viewport, đường dây gắn ngọn",QA06,Chờ phụ thuộc
+A3,M1,A,A2,Kết quả và replay,"Thắng thua tái hiện được, F mới, clean_ready",QA01–03,Chờ phụ thuộc
+B3,M1,B,B2,"Âm, kết quả, review","Kiểm focus, mute, retry và ghi review trên mock","QA02,06",Chờ phụ thuộc
+I1,M1,A+B,A3+B3,Ghép live,"Chơi thắng, thua và thử lại tại cùng SHA, hết P0/P1",QA01–03,Chờ phụ thuộc
+S2,M2,chung,I1,Mở protocol M2,"Chốt cấu hình, replay, preview hành vi mới và scope",QA04–07,Chờ phụ thuộc
+A4,M2,A,S2,Đáy và Lure,"Đúng biên thu và dừng, lần sai thứ ba thu về",QA07,Chờ phụ thuộc
+B4,M2,B,S2,Đầu cần và nhịp lure,"Thử 3 kỹ thuật, tín hiệu chỉ dẫn theo mồi",QA06,Chờ phụ thuộc
+A5,M2,A,A4,"Đá, nhảy, vợt sớm, đặc biệt","Kiểm mốc vợt, chuỗi combo và một lần quay đầu",QA04–07,Chờ phụ thuộc
+B5,M2,B,B4,"Ba mức hỗ trợ, dòng thử, cá lớn","Khó không lộ bóng, hiệu ứng không dừng luật",QA06,Chờ phụ thuộc
+I2,M2,A+B,A5+B5,Tích hợp ba kỹ thuật,Cùng replay ba mức và ba FPS,QA04–07,Chờ phụ thuộc
+A6,M2.5,A,I2,Chạy bot thật,"Bảng phanh, độ trễ, trận dài, thời gian và lỗi",Bot,Chờ phụ thuộc
+B6,M2.5,B,I2,Thử người chơi,"5–8 người, tỷ lệ và lỗi thao tác",Playtest,Chờ phụ thuộc
+I25,M2.5,A+B,A6+B6,Cổng qua mốc,Đạt ba ngưỡng hoặc sửa và thử lại,Playtest,Chờ phụ thuộc
+S3,M3a,chung,I25,Hợp đồng lưu,"Mock profile, command ID và xử lý lỗi",QA08,Chờ phụ thuộc
+A7,M3a,A,S3,"Hồ sơ, danh mục, sổ","15 loài, mở khóa, chống trùng khi reload",QA08,Chờ phụ thuộc
+B7,M3a,B,S3,"Hai vùng tự nhiên, sổ","Về được từ hồ sơ dở, hiển thị đúng khóa",QA08,Chờ phụ thuộc
+A8,M3a,A,A7,"Kinh tế, trang bị","Bán, thả, sửa, thưởng đúng một lần",QA08,Chờ phụ thuộc
+B8,M3a,B,B7,Chuẩn bị và shop,"Bộ miễn phí luôn chọn được, nút khóa khi ghi",QA08,Chờ phụ thuộc
+I3a,M3a,A+B,A8+B8,Chơi hồ sơ trắng,Từ 0 vàng tới mở suối và nạp lại,QA08,Chờ phụ thuộc
+S4,M3b,chung,I3a,Mock vé và ao,Giao dịch cuối và clock giả,QA09–10,Chờ phụ thuộc
+A9,M3b,A,S4,Ao và vé,"Cám, tải trọng, offline, INSPECT cuối",QA09–10,Chờ phụ thuộc
+B9,M3b,B,S4,"Cảnh ao, hồ trả phí","Ba góc, báo lượt, cảnh ao đầy không mất cá",QA09–10,Chờ phụ thuộc
+I3b,M3b,A+B,A9+B9,Tải lại và kiểm kinh tế,"Giữ kỷ lục, vé cuối, log ròng",QA09–10,Chờ phụ thuộc
+S5,M4,chung,I3b,Chốt bảng giải,"Payload bảng, kỷ lục, PNG và huy hiệu",QA11,Chờ phụ thuộc
+A10,M4,A,S5,"Giải, thưởng, huy hiệu","Hòa đúng luật, không dùng đồ cá nhân",QA11,Chờ phụ thuộc
+B10,M4,B,S5,"Bảng điểm, PNG, hoàn thiện","PNG 1200×1500, tiếng Việt, quyền asset",QA12,Chờ phụ thuộc
+I4,M4,A+B,A10+B10,Ứng viên phát hành,"Hồ sơ mới đạt 3 đích, loại đường thử",QA01–13,Chờ phụ thuộc

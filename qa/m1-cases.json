@@ -1,0 +1,24 @@
+{
+  "fixture": {"map":"lake","fish":"tilapia","caughtG":650,"bait":"worm","range":0,"difficulty":"easy","gear":[0,0,0],"brake":3,"seed":99991,"waitTicks":96,"inspectTicks":108,"nibbleTicks":[24,69],"biteStart":243},
+  "strike":[
+    {"at":159,"result":"early","grip":null},
+    {"at":204,"result":"early","grip":null},
+    {"at":243,"result":"perfect","grip":100},
+    {"at":269,"result":"perfect","grip":100},
+    {"at":270,"result":"hooked","grip":74},
+    {"at":341,"result":"hooked","grip":74},
+    {"at":342,"result":"late","grip":null}
+  ],
+  "safeNet":[
+    {"hp":20,"distanceM":3,"pressed":true,"landed":true},
+    {"hp":21,"distanceM":3,"pressed":true,"landed":false},
+    {"hp":20,"distanceM":3.01,"pressed":true,"landed":false},
+    {"hp":20,"distanceM":3,"pressed":false,"landed":false}
+  ],
+  "replays":[
+    {"id":"recover","action":"pause_at_bite_24_resume_after_5s","expected":"bite_tick_24_inputs_cleared"},
+    {"id":"hold","action":"perfect_then_hold_W_brake_3","expected":"landed_once"},
+    {"id":"safe","action":"normal_hook_then_no_input","expected":"landed"},
+    {"id":"retry","action":"retry_after_loss","expected":"clean_ready"}
+  ]
+}

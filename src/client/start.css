@@ -1,0 +1,679 @@
+@import './theme.css';
+.fishing-view {
+  position: relative;
+  isolation: isolate;
+  height: 100dvh;
+  min-height: 320px;
+  background: #61c4ed;
+  color: var(--foam);
+  font: 700 16px/1.16 var(--body);
+  user-select: none;
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+}
+.fishing-view:has([data-renderer='fallback']) {
+  background: url('/assets/ao-lang/pond-morning.jpg') center / cover;
+}
+.fishing-view:has([data-renderer='fallback']) .sign span::after {
+  content: ' · 2D';
+}
+.fishing-tackle {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  pointer-events: none;
+}
+.fishing-view::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 75% 80% at center, transparent 58%, #0c508330),
+    linear-gradient(transparent 80%, #082e4933);
+}
+.fishing-header {
+  position: absolute;
+  inset: var(--padding) var(--padding) auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 3;
+}
+.fishing-view button,
+.fishing-surface {
+  touch-action: none;
+  -webkit-touch-callout: none;
+}
+.fishing-view button {
+  pointer-events: auto;
+  cursor: pointer;
+  min-height: 44px;
+  min-width: 44px;
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 800;
+  transition:
+    filter 0.12s,
+    translate 0.12s;
+}
+.fishing-view button:disabled {
+  cursor: default;
+}
+.fishing-view button:enabled:hover {
+  filter: brightness(1.09);
+}
+.fishing-view button:enabled:active {
+  translate: 0 2px;
+  filter: brightness(0.96);
+}
+.fishing-view :is(button, a):focus-visible {
+  outline: 3px solid white;
+  outline-offset: 5px;
+}
+.fishing-surface {
+  position: absolute;
+  inset: 0;
+  outline: none;
+}
+.fishing-view:not([data-phase='READY']) .fishing-surface {
+  bottom: 24%;
+}
+.location {
+  display: flex;
+  align-items: center;
+  margin: -6px 0 0 -5px;
+  filter: drop-shadow(0 3px 2px #28190647);
+}
+.minimap {
+  width: clamp(98px, 9.2vw, 144px);
+  z-index: 1;
+}
+.sign {
+  padding: 6px 22px 8px 40px;
+  margin-left: -31px;
+  border: 4px solid #d7b170;
+  border-radius: 4px 28px 24px 4px;
+  box-shadow: var(--gilt);
+  min-width: 164px;
+  background: linear-gradient(#71452c, #482c21);
+}
+.sign h1 {
+  font-size: clamp(26px, 2.2vw, 38px);
+  font-weight: 800;
+  color: #fff9d8;
+  line-height: 1.1;
+  text-shadow: 0 2px #61280e;
+}
+.sign span {
+  display: block;
+  color: #ffeb93;
+  margin-top: 4px;
+  text-shadow: 0 2px #642c1b;
+}
+.fishing-view kbd {
+  font: 800 16px/1 var(--heading);
+  color: #4e3025;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 25px;
+  height: 25px;
+  padding: 1px 5px 0;
+  border-radius: 7px;
+  background: linear-gradient(#fffef6, #ffe69e);
+  border: 1.5px solid #53312b;
+  box-shadow:
+    inset 0 -3px #e5a951,
+    0 2px 0 #25192399;
+  text-shadow: none;
+}
+.bearing {
+  position: absolute;
+  top: calc(8px - var(--padding));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #163c40ed;
+  border: 2px solid #efd297;
+  border-radius: 28px;
+  box-shadow:
+    0 0 0 2px #453043,
+    0 3px 6px #16405d55,
+    inset 0 -3px #12274080;
+}
+.bearing button {
+  padding: 0 7px;
+  gap: 3px;
+}
+.bearing button:last-of-type {
+  order: 2;
+  flex-direction: row-reverse;
+}
+.bearing button svg {
+  color: #ffdb51;
+  filter: drop-shadow(0 1px #7e4516);
+}
+.azimuth {
+  width: 90px;
+  text-align: center;
+  line-height: 1.15;
+}
+.azimuth strong {
+  font-weight: 800;
+  text-shadow: var(--outline);
+}
+.azimuth div {
+  height: 7px;
+  position: relative;
+  margin-top: 3px;
+  background: repeating-linear-gradient(
+    to right,
+    #e8f9ffb3 0 2px,
+    transparent 2px 10px
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 18%,
+    #000 82%,
+    transparent
+  );
+}
+.azimuth div::after {
+  content: '';
+  position: absolute;
+  left: calc(50% - 2px);
+  inset-block: 0;
+  width: 4px;
+  background: var(--sun);
+}
+.quiet-button,
+.action-button {
+  background: linear-gradient(#f6cc77, #dc8e32 55%, #b55d1b);
+  border: 3px solid #efc67c;
+  box-shadow: var(--gilt);
+  border-radius: 50%;
+  color: var(--ink);
+}
+.quiet-button {
+  height: 54px;
+  width: 54px;
+}
+.quiet-button svg {
+  width: 26px;
+  height: 26px;
+  filter: drop-shadow(0 1px #fff29e);
+}
+.quiet-button span {
+  display: none;
+}
+.quiet-button kbd {
+  position: absolute;
+  bottom: -9px;
+  right: -8px;
+}
+.quiet-button:disabled {
+  filter: saturate(0.68);
+}
+.walk-pad {
+  position: absolute;
+  left: var(--padding);
+  bottom: calc(var(--padding) + 24px);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  place-items: center;
+  width: clamp(150px, 15vw, 224px);
+  aspect-ratio: 1;
+  background: radial-gradient(
+    circle,
+    #ffcf44 5%,
+    #fff0a3 5.4% 7%,
+    #27395e 7.4% 10%,
+    #18383988 10.4% 50%,
+    #fff2be8f 50.5% 51.3%,
+    transparent 52%
+  );
+}
+.walk-pad button {
+  width: 94%;
+  height: 94%;
+  border-radius: 35%;
+  background: linear-gradient(#427576eb, #183f47f5);
+  border: 2px solid #fff4bd;
+  color: #fffbe3;
+  box-shadow:
+    0 0 0 2px #223a62,
+    inset 0 -3px #102c3088,
+    inset 0 2px #94bcb6,
+    0 5px 7px #101a3b44;
+}
+.walk-pad button[data-code='KeyW'] {
+  grid-area: 1/2;
+}
+.walk-pad button[data-code='KeyA'] {
+  grid-area: 2/1;
+}
+.walk-pad button[data-code='KeyS'] {
+  grid-area: 3/2;
+}
+.walk-pad button[data-code='KeyD'] {
+  grid-area: 2/3;
+}
+.walk-pad svg {
+  filter: drop-shadow(0 2px #133a84);
+}
+.walk-pad kbd {
+  position: absolute;
+  bottom: -6px;
+  right: -7px;
+}
+.walk-pad span {
+  position: absolute;
+  bottom: -29px;
+  text-shadow: var(--outline);
+  font-weight: 800;
+  font-size: 17px;
+}
+[data-charging='true'] .walk-pad {
+  opacity: 0.42;
+}
+.fishing-actions {
+  position: absolute;
+  right: calc(var(--padding) + 12px);
+  bottom: calc(var(--padding) + 34px);
+}
+.action-button {
+  width: clamp(98px, 9vw, 140px);
+  aspect-ratio: 1;
+  flex-direction: column;
+  gap: 5px;
+  color: white;
+  text-shadow: var(--outline);
+  font-size: clamp(22px, 2vw, 34px);
+  white-space: nowrap;
+}
+.action-button[data-emphasis='false'] {
+  background: linear-gradient(#568b8f, #21505a);
+  border-color: #e4f5ff;
+}
+.cast-button {
+  justify-content: flex-end !important;
+  padding-bottom: 11%;
+  gap: 0;
+}
+.cast-button span {
+  font-size: 1.1em;
+  letter-spacing: -0.025em;
+}
+.cast-button .fish-icon {
+  width: 79%;
+  position: absolute;
+  top: -7%;
+  left: 10%;
+  transform: rotate(-13deg);
+  filter: drop-shadow(0 3px #ad41266e);
+}
+.cast-button kbd {
+  position: absolute;
+  right: -12px;
+  bottom: -6px;
+}
+.cast-button small {
+  position: absolute;
+  bottom: -37px;
+  font-size: 17px;
+  color: var(--foam);
+  font-weight: 800;
+}
+.cast-meter {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--padding) + 24px);
+  transform: translateX(-50%);
+  pointer-events: none;
+  text-align: center;
+  width: 134px;
+}
+.range {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 21px;
+  font-weight: 800;
+  text-shadow: var(--outline);
+  -webkit-text-stroke: 3px #16324b;
+  paint-order: stroke fill;
+}
+.range span {
+  color: #fff371;
+}
+.power-track {
+  margin: 3px 0;
+  position: relative;
+  height: 12px;
+  border-radius: 8px;
+  border: 2px solid #ffe58a;
+  background: #12395aca;
+  box-shadow:
+    0 0 0 2px #423338,
+    inset 0 2px 0 #102b4190;
+}
+.power-track::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: linear-gradient(
+    to right,
+    transparent 34%,
+    #fff8c5 34% 35%,
+    transparent 35% 69%,
+    #fff8c5 69% 70%,
+    transparent 70%
+  );
+}
+.power-track > div {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #54f06a, #ffe34a, #ff8e22);
+}
+.power-track i {
+  position: absolute;
+  top: -5px;
+  bottom: -5px;
+  width: 6px;
+  border-radius: 4px;
+  background: white;
+  box-shadow: 0 0 0 1.5px #48352c;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+[data-charging='true'] .cast-meter {
+  width: min(36vw, 240px);
+}
+[data-charging='true'] .power-track {
+  height: 18px;
+}
+.fishing-meters {
+  position: absolute;
+  top: calc(var(--padding) + clamp(101px, 9.5vw, 150px));
+  left: var(--padding);
+  width: 180px;
+  display: grid;
+  gap: 6px;
+  padding: 11px 16px;
+  color: white;
+  background: #112f33eb;
+  border: 2px solid #dec18c;
+  border-radius: 18px;
+  box-shadow: 0 0 0 2px #563424;
+}
+.rig-summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.rig-summary strong {
+  color: var(--foam);
+}
+.load-meter {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  row-gap: 2px;
+  font-size: 13px;
+}
+.load-meter[data-overload='true'] strong {
+  color: var(--alert);
+}
+.load-track {
+  grid-column: 1 / -1;
+  height: 4px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #72877580;
+}
+.load-track > span {
+  display: block;
+  height: 100%;
+  background: var(--tide);
+}
+.load-meter[data-overload='true'] .load-track > span {
+  background: var(--alert);
+}
+.pause-dialog {
+  position: fixed;
+  margin: auto;
+  width: min(410px, calc(100vw - 32px));
+  padding: 26px;
+  color: var(--foam);
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: var(--panel-radius);
+}
+.pause-dialog::backdrop {
+  background: #12231bbd;
+}
+.pause-dialog h2 {
+  font: 700 30px/1.12 var(--heading);
+}
+.pause-dialog p {
+  margin: 9px 0 19px;
+  color: var(--muted);
+}
+
+.preview-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 13px;
+  padding: 2px var(--padding);
+  background: var(--panel);
+}
+.preview-links a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: var(--tide);
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.action-status {
+  position: absolute;
+  bottom: 9%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: #fff;
+  font-size: clamp(15px, 1.35vw, 21px);
+  text-shadow: var(--outline);
+  width: min(58vw, 720px);
+  pointer-events: none;
+}
+.action-status h2 {
+  font: 800 clamp(26px, 3.2vw, 52px)/1.17 var(--heading);
+  color: #fff497;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 5px #402543;
+  filter: drop-shadow(0 2px #5b3030);
+}
+.action-status p {
+  margin-top: 4px;
+}
+[data-phase='READY'] .action-status {
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.pause-dialog .action-button {
+  border-radius: 18px;
+  width: auto;
+  padding: 9px 21px;
+  font-size: 21px;
+  aspect-ratio: auto;
+}
+.preview-label {
+  background: var(--panel);
+  padding: 10px;
+  border-radius: 15px;
+}
+.preview-links {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  flex-wrap: nowrap;
+  overflow: auto;
+  white-space: nowrap;
+}
+@media (max-width: 850px), (max-height: 540px) {
+  .cast-button kbd {
+    right: -9px;
+    bottom: -10px;
+    height: 21px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 850px) {
+  .minimap {
+    width: 84px;
+  }
+  .sign {
+    min-width: 132px;
+    padding: 6px 13px 6px 34px;
+    font-size: 13px;
+  }
+  .sign h1 {
+    font-size: 22px;
+  }
+  .azimuth {
+    width: 62px;
+    font-size: 13px;
+  }
+  .bearing button {
+    gap: 0;
+    padding-inline: 4px;
+  }
+  .action-status {
+    left: 39%;
+    width: 61%;
+  }
+  .walk-pad {
+    width: 144px;
+  }
+  .fishing-meters {
+    top: 100px;
+    width: 148px;
+    padding: 9px 12px;
+  }
+}
+@media (max-width: 640px) {
+  .bearing {
+    top: 72px;
+  }
+  .walk-pad {
+    width: 138px;
+    bottom: 36px;
+  }
+  .walk-pad button {
+    height: 44px;
+    width: 44px;
+  }
+  .walk-pad svg {
+    width: 23px;
+  }
+  .fishing-view .walk-pad kbd {
+    font-size: 13px;
+    height: 20px;
+    min-width: 20px;
+    padding-inline: 3px;
+  }
+  .fishing-actions {
+    right: 20px;
+    bottom: 43px;
+  }
+  .action-button {
+    width: 88px;
+    font-size: 20px;
+  }
+  .action-status {
+    width: 58%;
+    left: 33%;
+    bottom: 7%;
+  }
+  .cast-meter {
+    bottom: 17px;
+  }
+  .fishing-meters {
+    font-size: 14px;
+  }
+  .quiet-button {
+    width: 46px;
+    height: 46px;
+  }
+  .fishing-view:not([data-phase='READY']) .fishing-surface {
+    bottom: 29%;
+  }
+  .walk-pad span,
+  .cast-button small {
+    font-size: 15px;
+  }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  .minimap {
+    width: 66px;
+  }
+  .sign {
+    min-width: 118px;
+    padding-block: 4px;
+  }
+  .bearing {
+    top: 0;
+  }
+  .bearing button svg {
+    display: none;
+  }
+  .fishing-meters {
+    top: 83px;
+  }
+  .walk-pad {
+    width: 136px;
+    bottom: 17px;
+  }
+  .walk-pad span {
+    display: none;
+  }
+  .action-button {
+    width: 80px;
+    font-size: 18px;
+  }
+  .action-status {
+    bottom: 4%;
+    font-size: 14px;
+  }
+  .action-status h2 {
+    font-size: 22px;
+  }
+  .fishing-actions {
+    bottom: 32px;
+  }
+  .cast-button small {
+    bottom: -30px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fishing-view button {
+    transition: none;
+  }
+}

@@ -1,0 +1,163 @@
+.fishing-header .sound-button {
+  margin-left: auto;
+  margin-right: 16px;
+}
+.fishing-meters {
+  pointer-events: none;
+}
+[data-phase='FIGHT'] .fishing-meters {
+  width: 202px;
+  gap: 9px;
+}
+[data-phase='FIGHT'] .load-meter {
+  font-size: 15px;
+}
+[data-phase='FIGHT'] .load-track {
+  height: 7px;
+}
+[data-phase='FIGHT'] .load-meter:nth-child(2) .load-track > span {
+  background: #ffbe47;
+}
+[data-phase='FIGHT'] .load-meter:nth-child(4) .load-track > span {
+  background: #8fd8ff;
+}
+.vitals,
+.technique {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #fff0bd;
+}
+.technique {
+  position: absolute;
+  top: calc(100% + 14px);
+  left: 0;
+  flex-direction: column;
+  gap: 6px;
+  text-shadow: var(--outline);
+  color: white;
+}
+[data-phase='FIGHT'] .fishing-actions {
+  display: flex;
+  align-items: flex-end;
+  gap: 18px;
+}
+.fishing-actions .give-button {
+  width: clamp(75px, 6.7vw, 104px);
+  font-size: 20px;
+}
+.give-button:disabled {
+  filter: saturate(0.4);
+  cursor: default;
+}
+.fishing-actions [aria-pressed='true'] {
+  box-shadow:
+    var(--gilt),
+    inset 0 6px 10px #90351e90;
+}
+[data-danger='true'] .action-status h2,
+[data-phase='LOST'] .action-status h2 {
+  color: #ffbc92;
+}
+[data-phase='LANDED'] .action-status h2 {
+  font-size: clamp(29px, 4.5vw, 70px);
+}
+[data-phase='FIGHT'] .action-status {
+  width: 48%;
+}
+.action-status p {
+  font-weight: 800;
+  text-shadow:
+    0 2px 3px #13203a,
+    0 1px 5px #13203a,
+    0 -1px 3px #13203a;
+}
+@media (max-width: 960px), (max-height: 540px) {
+  [data-phase='FIGHT'] .fishing-meters {
+    width: 155px;
+    padding: 8px 10px;
+    gap: 5px;
+  }
+  [data-phase='FIGHT'] .load-meter,
+  .vitals,
+  .technique {
+    font-size: 13px;
+  }
+  [data-phase='FIGHT'] .action-status {
+    left: 43%;
+    width: 41%;
+  }
+  [data-phase='FIGHT'] .fishing-actions {
+    gap: 12px;
+    right: 15px;
+  }
+  .fishing-actions .give-button {
+    width: 68px;
+    font-size: 17px;
+  }
+}
+@media (max-width: 640px) {
+  .fishing-header .sound-button {
+    margin-right: 10px;
+  }
+  [data-phase='FIGHT'] .fishing-actions {
+    bottom: 24px;
+  }
+  [data-phase='FIGHT'] .action-status {
+    bottom: 150px;
+    left: 50%;
+    width: 92%;
+  }
+  .technique {
+    display: none;
+  }
+  [data-phase='FIGHT'] .fishing-meters {
+    width: 156px;
+  }
+  .rig-summary {
+    font-size: 13px;
+  }
+}
+@media (max-height: 540px) {
+  .technique {
+    display: none;
+  }
+  [data-phase='FIGHT'] .action-status {
+    left: 49%;
+    width: 45%;
+    bottom: 3%;
+  }
+  [data-phase='FIGHT'] .fishing-actions {
+    bottom: 17px;
+  }
+}
+.load-track {
+  position: relative;
+}
+.load-track i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #fff;
+  box-shadow: 0 0 1px #061926;
+}
+[data-phase='FIGHT'] .load-meter[data-overload='true'] .load-track > span {
+  background: #ff7948;
+}
+@media (max-width: 400px) {
+  .fishing-header .quiet-button {
+    height: 44px;
+    width: 44px;
+  }
+  .fishing-header .sound-button {
+    margin-right: 7px;
+  }
+  .fishing-header .sign {
+    min-width: 110px;
+    padding-right: 6px;
+  }
+  .fishing-header .sign h1 {
+    font-size: 19px;
+  }
+}

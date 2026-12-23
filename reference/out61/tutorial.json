@@ -1,0 +1,122 @@
+[
+  {
+    "b": 1,
+    "bot": "ideal",
+    "firstDashBreak": 0,
+    "firstDashPeak": 34.165,
+    "endP50": 180,
+    "win": 0
+  },
+  {
+    "b": 1,
+    "bot": "hold",
+    "firstDashBreak": 0,
+    "firstDashPeak": 87.931,
+    "endP50": 180,
+    "win": 0
+  },
+  {
+    "b": 1,
+    "bot": "idle",
+    "firstDashBreak": 0,
+    "firstDashPeak": 36.145,
+    "endP50": 17.417,
+    "win": 0
+  },
+  {
+    "b": 2,
+    "bot": "ideal",
+    "firstDashBreak": 0,
+    "firstDashPeak": 45.554,
+    "endP50": 20.6,
+    "win": 128
+  },
+  {
+    "b": 2,
+    "bot": "hold",
+    "firstDashBreak": 0,
+    "firstDashPeak": 99.319,
+    "endP50": 19.7,
+    "win": 0
+  },
+  {
+    "b": 2,
+    "bot": "idle",
+    "firstDashBreak": 0,
+    "firstDashPeak": 47.545,
+    "endP50": 17.483,
+    "win": 0
+  },
+  {
+    "b": 3,
+    "bot": "ideal",
+    "firstDashBreak": 0,
+    "firstDashPeak": 56.9,
+    "endP50": 19.733,
+    "win": 128
+  },
+  {
+    "b": 3,
+    "bot": "hold",
+    "firstDashBreak": 128,
+    "firstDashPeak": 110.095,
+    "endP50": 11.133,
+    "win": 0
+  },
+  {
+    "b": 3,
+    "bot": "idle",
+    "firstDashBreak": 0,
+    "firstDashPeak": 58.94,
+    "endP50": 17.483,
+    "win": 0
+  },
+  {
+    "b": 4,
+    "bot": "ideal",
+    "firstDashBreak": 0,
+    "firstDashPeak": 56.9,
+    "endP50": 19.733,
+    "win": 128
+  },
+  {
+    "b": 4,
+    "bot": "hold",
+    "firstDashBreak": 128,
+    "firstDashPeak": 120.904,
+    "endP50": 11.05,
+    "win": 0
+  },
+  {
+    "b": 4,
+    "bot": "idle",
+    "firstDashBreak": 0,
+    "firstDashPeak": 65.105,
+    "endP50": 17.483,
+    "win": 0
+  },
+  {
+    "b": 5,
+    "bot": "ideal",
+    "firstDashBreak": 0,
+    "firstDashPeak": 56.9,
+    "endP50": 19.733,
+    "win": 128
+  },
+  {
+    "b": 5,
+    "bot": "hold",
+    "firstDashBreak": 128,
+    "firstDashPeak": 130.43,
+    "endP50": 11,
+    "win": 0
+  },
+  {
+    "b": 5,
+    "bot": "idle",
+    "firstDashBreak": 0,
+    "firstDashPeak": 65.105,
+    "endP50": 17.483,
+    "win": 0
+  }
+]

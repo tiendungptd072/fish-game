@@ -1,0 +1,8 @@
+Mốc,Nhóm,Tài nguyên,Phụ trách,Đường dẫn,Nguồn,Quyền,Trạng thái
+M1,Cảnh,Ao làng buổi sáng,B,public/assets/ao-lang/pond-morning.jpg,ImageGen tích hợp,Tạo riêng cho dự án,JPG 86%
+M1,Cần,Tay phải đeo găng cầm cán bần và máy câu,B,public/assets/ao-lang/cork-grip.png,ImageGen tích hợp,Tạo riêng cho dự án,PNG nền trong suốt 800 px
+M1,Cảnh,Làng và mặt nước 3D,B,src/client/scene/village.ts và water.ts,Tự dựng bằng Three.js và GLSL,Mã nguồn của dự án,WebGL 2
+M1,Cần,Cần phao máy tay và dây 3D,B,src/client/scene/rig.ts,Tự dựng bằng hình học Three.js,Mã nguồn của dự án,WebGL 2
+M1,HUD,Cá nút Ném và favicon,B,public/assets/ao-lang/fish.svg,Vector tự vẽ cho Fishing Beyond,Tác phẩm riêng của dự án,SVG
+M1,HUD,Baloo 2 Latin và Vietnamese,B,public/assets/baloo/,@fontsource-variable/baloo-2 5.3.1,SIL OFL 1.1 kèm OFL.txt,WOFF2
+M1,Cảnh,Cầu vòng và cối xay,B,src/client/scene/village.ts,Tự dựng bằng hình học Three.js,Mã nguồn của dự án,WebGL 2

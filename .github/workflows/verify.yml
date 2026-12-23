@@ -1,0 +1,32 @@
+name: verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.3.14
+      - name: Check M1 write scope
+        if: github.event_name == 'pull_request'
+        env:
+          HEAD_BRANCH: ${{ github.head_ref }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          case "$HEAD_BRANCH" in
+            a/m1-*) node tools/scope.mjs a "$BASE_SHA" ;;
+            b/m1-*) node tools/scope.mjs b "$BASE_SHA" ;;
+            *) echo "Review shared or later scope manually" ;;
+          esac
+      - run: bun install --frozen-lockfile
+      - run: bun run verify
+      - run: bunx playwright install --with-deps chromium
+      - run: bun run e2e
